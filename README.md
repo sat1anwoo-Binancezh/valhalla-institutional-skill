@@ -13,6 +13,40 @@ It is designed for disciplined analysis, not automatic trading and not continuou
 - Treats long, short, neutral, and observe as equally valid outcomes.
 - Requires invalidation and actionability before using trade-entry language.
 
+## Standard Workflow
+
+Valhalla follows a fixed process so that future analysis stays objective:
+
+1. Classify the asset.
+   - Binance Futures crypto routes to the Crypto Desk.
+   - US equities route to the US Equity Desk.
+   - Ambiguous symbols require one clear assumption or one short clarification.
+
+2. Classify the input.
+   - Gainer list: candidate screening only.
+   - Single symbol without chart: directional analysis only.
+   - 15m chart: structure and direction.
+   - 15m + 5m chart: structure plus execution trigger.
+   - Pre-drawn entry/stop/target box: short trade-plan tweet unless full voting is requested.
+
+3. Run seats in order.
+   - Crypto: bit浪浪 -> Binance -> Orion if real evidence exists -> Locktower -> Final Chair.
+   - US equities: Serenity -> facts/valuation -> macro/regime -> chart/execution -> Final Chair.
+
+4. Score both sides.
+   - Bullish case, bearish case, and observe/no-trade case are scored separately.
+   - Strong evidence wins; word count does not.
+
+5. Apply the Actionability Gate.
+   - A trade is actionable only when direction, trigger, invalidation, and crowding risk are all clear.
+   - Otherwise the output must remain tracking, waiting, or observe.
+
+6. Produce the report.
+   - Lead with the conclusion.
+   - Show seat votes.
+   - Show strongest evidence and strongest counter-evidence.
+   - State invalidation and next data needed.
+
 ## Core Seats
 
 ### Crypto Desk
@@ -109,6 +143,28 @@ Copy-Item -Recurse . "$env:USERPROFILE\.codex\skills\crypto-trader-refined"
 ```
 
 Then start a new Codex session or reload skills.
+
+## How To Maintain This Skill
+
+Edit the source copy in this repository first, then copy it into the local Codex skills directory:
+
+```powershell
+$src = "."
+$dst = "$env:USERPROFILE\.codex\skills\crypto-trader-refined"
+Copy-Item -Recurse -Force "$src\SKILL.md" "$dst\SKILL.md"
+Copy-Item -Recurse -Force "$src\agents" "$dst\agents"
+Copy-Item -Recurse -Force "$src\references" "$dst\references"
+Copy-Item -Recurse -Force "$src\evals" "$dst\evals"
+```
+
+After changes, validate with Codex's skill creator validator:
+
+```powershell
+$env:PYTHONUTF8 = "1"
+python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_validate.py" "$dst"
+```
+
+Before changing behavior, update `evals/regression-cases.md` when the change protects a rule that should not regress.
 
 ## Example Prompts
 
