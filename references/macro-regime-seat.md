@@ -8,7 +8,7 @@ This seat answers:
 
 `Is the broader market regime helping or fighting the trade/investment thesis?`
 
-It is not a permanent bull or bear seat. Macro can support, oppose, or neutralize a setup.
+It is not a permanent bull or bear seat. Macro can support or oppose a setup; when mixed, it still casts a low-confidence long/short vote and lowers execution confidence.
 
 ## Evidence To Check
 
@@ -29,8 +29,8 @@ Vote:
 
 - `偏多`: regime supports risk-taking or the specific sector.
 - `偏空`: regime pressures the asset, sector, or valuation multiple.
-- `中性`: mixed or not material to this horizon.
-- `观察`: key macro event is imminent or data is unavailable.
+- `低置信偏多`: mixed or not material, but the better asymmetry still favors risk-taking.
+- `低置信偏空`: mixed, event-heavy, or data-limited, but the better asymmetry still favors risk reduction/short bias.
 
 ## Output Block
 

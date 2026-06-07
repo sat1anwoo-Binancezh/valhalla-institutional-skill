@@ -85,10 +85,10 @@ Use OpenNews articles as six qualitative voting seats. Each seat can vote:
 
 - `bullish`
 - `bearish`
-- `neutral`
+- `mixed`
 - `unavailable`
 
-Do not force a vote when the source is inaccessible, stale, or irrelevant.
+Do not force a source-level vote when the source is inaccessible, stale, or irrelevant. However, the Final Chair must convert the news chamber into a low-confidence long/short contribution when producing the overall result.
 
 ## Six News Seats
 
@@ -105,7 +105,7 @@ Do not force a vote when the source is inaccessible, stale, or irrelevant.
    - Role: identify listings, perps, earn/launchpool, trading campaigns, delisting warnings, deposit/withdrawal changes.
 
 4. **Official project sources**
-   - Use OpenNews links/summaries when they point to official project updates; otherwise mark neutral/unavailable.
+   - Use OpenNews links/summaries when they point to official project updates; otherwise mark mixed/unavailable.
    - Role: verify whether the catalyst is real project progress or just secondary-media amplification.
 
 5. **Event calendar**
@@ -130,7 +130,7 @@ Vote `bearish` when:
 - official sources do not support the market narrative;
 - social hype is crowded and fundamentals are weak.
 
-Vote `neutral` when:
+Vote `mixed` when:
 - news exists but does not clearly alter supply/demand;
 - evidence is mixed;
 - catalyst is real but already obvious and not enough for direction.
@@ -145,7 +145,7 @@ Vote `unavailable` when:
 Summarize as:
 
 ```text
-新闻/催化席位：BULL x / BEAR x / NEUTRAL x / UNAVAILABLE x
+新闻/催化席位：BULL x / BEAR x / MIXED x / UNAVAILABLE x
 - 实时新闻：
 - 近期新闻聚合：
 - 交易所公告：

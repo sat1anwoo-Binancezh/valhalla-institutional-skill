@@ -85,6 +85,8 @@ Each vote contains:
 - `reason`
 - `metrics`
 
+If the raw script returns `neutral`, treat it as `low-information flow`, not as a final direction. The Final Chair must still choose the better long/short side using price structure, crowding, and other seats, then reduce confidence or set execution to `等触发`.
+
 ## Interpretation
 
 This seat answers:

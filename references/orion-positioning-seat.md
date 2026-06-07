@@ -27,7 +27,8 @@ Vote:
 
 - `偏多`: positioning supports continuation and no obvious crowding danger.
 - `偏空`: positioning shows crowded longs, weakening participation, failed continuation, or reversal risk.
-- `观望`: conflicting, stale, unreadable, or only partial screenshot.
+- `低置信偏多`: weak/partial positioning evidence leans supportive, but confirmation is incomplete.
+- `低置信偏空`: weak/partial positioning evidence leans crowded, stale, or reversal-prone, but confirmation is incomplete.
 - `unavailable`: no real Orion evidence.
 
 ## Output Block

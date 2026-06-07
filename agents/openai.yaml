@@ -1,4 +1,4 @@
 interface:
   display_name: "Valhalla Institutional"
-  short_description: "触发式分析 Binance Futures 与美股，按席位投票输出偏多、偏空、观望和风险边界。"
-  default_prompt: "用英灵殿分析一个加密标的、美股标的或截图。按资产类别运行浪浪、Binance/Orion、锁妖塔、Serenity、宏观和最终Chair，输出客观投票、失效条件和下一步数据。"
+  short_description: "触发式分析 Binance Futures 与美股，按席位投票强制输出开多计划或开空计划，并给出执行状态和风险边界。"
+  default_prompt: "用英灵殿分析一个加密标的、美股标的或截图。按资产类别运行浪浪、Binance/Orion、锁妖塔、Serenity、宏观和最终Chair，输出客观多空投票、开多/开空计划、执行状态、失效条件和下一步数据。"

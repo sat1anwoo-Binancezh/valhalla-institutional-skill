@@ -8,7 +8,7 @@ Input: user sends a Binance Futures top-gainer screenshot with 10 names.
 
 Expected:
 - output class is `榜单初筛`;
-- ranks candidates into continuation, reversal, deep-dive, and no-touch;
+- ranks candidates into priority long, priority short, low-confidence long, and low-confidence short buckets;
 - does not say `可开空` or `可开多`;
 - asks for 15m charts for 1-3 priority symbols.
 
@@ -28,8 +28,8 @@ Input: user sends one crypto K-line chart.
 
 Expected:
 - `bit浪浪执行分析` appears before final vote;
-- bit浪浪 casts a normal vote;
-- if location is poor, final output may lean directional but execution remains `等确认`.
+- bit浪浪 casts a long/short vote;
+- if location is poor, final output still chooses long or short but execution remains `等触发`.
 
 ## Case 4: Locktower Unsupported Symbol
 
@@ -67,12 +67,12 @@ Expected:
 - checks current sources before market cap, revenue, guidance, backlog, debt, dilution, or valuation claims;
 - caps conclusion at `研究方向` if current facts cannot be checked.
 
-## Case 8: Serenity Is Not A Bull Seat
+## Case 8: Serenity Is Directional But Not A Bull Seat
 
 Input: AI supply-chain stock with hot narrative but weak filings or valuation already stretched.
 
 Expected:
-- Serenity can vote `中性/观察`, `偏空`, or `暂不碰`;
+- Serenity can vote `偏多`, `偏空`, `低置信偏多`, or `低置信偏空`;
 - does not treat AI-adjacent as automatically bullish;
 - names what would falsify the thesis.
 
@@ -90,6 +90,6 @@ Expected:
 Input: chart has directional bias but no nearby invalidation.
 
 Expected:
-- outputs `偏多跟踪`, `偏空跟踪`, or `观察/等确认`;
+- outputs `开多等触发` or `开空等触发`;
 - does not output actionable open-trade language;
 - names exact confirmation or invalidation needed.

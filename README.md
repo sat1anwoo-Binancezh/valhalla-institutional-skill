@@ -15,7 +15,7 @@
 
 ### 核心原则
 
-1. 多、空、观望都是正常结果。
+1. 最终方向只有开多计划和开空计划；证据不足时输出等触发，不输出观望/不碰作为最终结论。
 2. 榜单只做初筛，不直接给开单建议。
 3. 方向判断不等于可以入场。
 4. 可执行交易必须同时具备方向、触发、附近失效位和拥挤风险说明。
@@ -44,7 +44,7 @@
    - 加密：bit浪浪 -> Binance 官方流 -> Orion 真实持仓异动 -> 锁妖塔 -> Final Chair。
    - 美股：Serenity 卡点 -> 事实/估值 -> 宏观/市场状态 -> 技术执行 -> Final Chair。
 
-4. **分别评估多头、空头和观望理由**
+4. **分别评估开多和开空理由**
    - 不能只写一个方向的理由。
    - 不能用篇幅制造“看起来平衡”。
    - 必须按证据强度、数据新鲜度和可执行性定权重。
@@ -67,7 +67,7 @@
 1. `bit浪浪执行席`
    - 先看 15 分钟结构，再看 5 分钟触发。
    - 必须在最终投票前先独立发言。
-   - 可以投：强多、偏多、观望、偏空、强空。
+   - 可以投：强多、偏多、偏多等触发、偏空等触发、偏空、强空。
 
 2. `Binance官方资金流席`
    - Binance Futures 官方公共数据是合约分析的首选来源。
@@ -85,7 +85,7 @@
 5. `Final Chair`
    - 汇总各席位。
    - 解释分歧。
-   - 如果方向清楚但位置不好，结论可以偏多/偏空，但执行必须保持等确认。
+   - 必须输出开多计划或开空计划；如果方向清楚但位置不好，执行必须保持等触发。
 
 ### 美股席位
 
@@ -94,7 +94,7 @@
 1. `Serenity供应链/卡点席`
    - 判断是真卡点还是伪叙事。
    - 不自动看多 AI 相关股票。
-   - 可以投偏多、中性/观察、偏空、暂不碰或不在能力圈。
+   - 可以投偏多、偏空、低置信偏多或低置信偏空；适用性不足时先标注适用性，再交给事实/估值和技术席继续投票。
 
 2. `事实与估值席`
    - 检查当前市场价格、市值、财报、指引、订单、客户、债务、稀释和估值。
@@ -108,7 +108,7 @@
    - 判断趋势、位置、关键位、失效位和执行质量。
 
 5. `Final Chair`
-   - 输出偏多跟踪、偏空跟踪、中性、观察/等确认或暂不碰。
+   - 输出开多计划或开空计划，并标记可执行或等触发。
 
 ### 输出模式
 
@@ -224,7 +224,7 @@ It is not an auto-trading bot, not a continuous monitor, and not a return guaran
 
 ### Core Principles
 
-1. Long, short, neutral, and observe are all valid outputs.
+1. Final direction must choose a long plan or short plan; weak evidence becomes wait-for-trigger, not observe/no-touch.
 2. A gainer list is only a screening surface, not a trade signal.
 3. Direction is not execution permission.
 4. An actionable trade requires direction, trigger, nearby invalidation, and crowding-risk awareness.
@@ -252,7 +252,7 @@ It is not an auto-trading bot, not a continuous monitor, and not a return guaran
    - US equities: Serenity -> facts/valuation -> macro/regime -> chart/execution -> Final Chair.
 
 4. **Score both sides**
-   - Bullish, bearish, and observe/no-trade cases are evaluated separately.
+   - Bullish and bearish cases are evaluated separately.
    - Evidence strength wins; word count does not.
 
 5. **Apply the Actionability Gate**
@@ -274,7 +274,7 @@ Default order:
 1. `bit浪浪 execution seat`
    - Reads 15m structure first, then 5m trigger.
    - Must speak before final voting.
-   - Votes strong long, long, observe, short, or strong short.
+   - Votes strong long, long, long-wait-trigger, short-wait-trigger, short, or strong short.
 
 2. `Binance official flow seat`
    - Uses Binance Futures official public data as the preferred source.
@@ -298,7 +298,7 @@ Default order:
 
 1. `Serenity bottleneck seat`
    - Tests whether the story is a real supply-chain bottleneck or only a hot narrative.
-   - Can vote bullish, neutral/observe, bearish, no-touch, or out-of-scope.
+   - Can vote bullish, bearish, low-confidence bullish, or low-confidence bearish.
 
 2. `Facts and valuation seat`
    - Checks current price, market cap, filings, earnings, guidance, backlog, customers, debt, dilution, and valuation.
@@ -311,7 +311,7 @@ Default order:
    - Separates thesis from timing, key levels, invalidation, and execution quality.
 
 5. `Final Chair`
-   - Outputs bullish tracking, bearish tracking, neutral, observe/wait, or no-touch.
+   - Outputs a long plan or short plan with executable/wait-for-trigger status.
 
 ### Output Modes
 

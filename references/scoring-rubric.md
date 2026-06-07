@@ -1,6 +1,6 @@
-# Direction-Neutral Scoring Rubric
+# Long/Short Scoring Rubric
 
-Score bullish and bearish cases separately. Do not start from the user's preferred direction. Use half-points when useful and explain the reason.
+Score bullish and bearish cases separately. Do not start from the user's preferred direction. The final direction must choose long or short; weak evidence changes execution status to `等触发`, not to no-trade.
 
 ## Bullish Continuation Score
 
@@ -30,7 +30,7 @@ Signals:
 - MACD/volume momentum contracts after a high retest;
 - 5m short trigger is close to invalidation when execution is requested.
 
-## Observe/No-Trade Risk Score
+## Execution Friction Score
 
 0: clean structure and clear invalidation.  
 3: mixed evidence, mid-range price, or incomplete trigger.  
@@ -59,7 +59,7 @@ Use mainly for US equities, indices, BTC/ETH, and rate/liquidity-sensitive trade
 
 - Bullish regime: index/sector breadth supports the asset, rates/dollar are not pressuring valuation, risk appetite is improving.
 - Bearish regime: rates/dollar/volatility pressure the asset, sector leadership is fading, or an imminent macro event makes timing poor.
-- Neutral regime: macro is mixed, not material to the trade horizon, or current data was not checked.
+- Low-signal regime: macro is mixed, not material to the trade horizon, or current data was not checked. Convert this into lower confidence for the better long/short side.
 
 ## Execution Quality Score
 
@@ -79,14 +79,16 @@ Signals:
 
 Return these labels:
 
-- `偏多跟踪`: bullish score leads, but execution may still need confirmation.
-- `偏空跟踪`: bearish score leads, but execution may still need confirmation.
-- `观察/等确认`: no-trade risk is high or evidence conflicts.
-- `暂不碰`: data is insufficient, liquidity is poor, or invalidation is not controllable.
+- `开多计划`: bullish score leads and execution quality is adequate.
+- `开空计划`: bearish score leads and execution quality is adequate.
+- `开多等触发`: bullish score leads, but trigger, invalidation, or location is incomplete.
+- `开空等触发`: bearish score leads, but trigger, invalidation, or location is incomplete.
 
-Actionable wording such as `可开多` or `可开空` requires:
+Actionable wording such as `现在可执行` requires:
 
 - a directional score clearly leads;
-- no-trade risk is not high;
+- execution friction is not high;
 - execution quality is at least 4;
 - invalidation is explicit and nearby.
+
+If execution friction is high, still choose the better long/short side, then mark execution as `等触发` and name the missing trigger.

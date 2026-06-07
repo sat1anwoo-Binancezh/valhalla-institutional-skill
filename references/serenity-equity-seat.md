@@ -26,7 +26,7 @@ It does not replace:
 
 1. **Scope**
    - Identify whether the task is a single ticker, sector, supply chain, or thesis.
-   - If the ticker is outside the Serenity lane, mark `不在能力圈` and switch to ordinary equity analysis.
+   - If the ticker is outside the Serenity lane, mark `适用性：弱/普通股票分析`, then switch to ordinary equity analysis. Do not use this as a final no-touch conclusion.
 
 2. **L0 facts**
    - Pull current market cap, price, business segments, revenue, gross margin, net income or cash burn, cash/debt, backlog/orders, guidance, and major customers when available.
@@ -67,7 +67,7 @@ It does not replace:
    - `未核实`: clue only; cannot carry the conclusion.
 
 8. **Seat vote**
-   - Vote `偏多`, `中性/观察`, `偏空`, `暂不碰`, or `不在能力圈`.
+   - Vote `偏多`, `偏空`, `低置信偏多`, or `低置信偏空`.
    - Optional secondary label: `Fire Sale`, `Extremely Strong Buy`, `Buy`, `Hold`, `Sell`, but only if it adds clarity.
    - Always state what would falsify the thesis.
 
