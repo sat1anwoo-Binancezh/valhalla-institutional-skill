@@ -79,6 +79,8 @@ Classify the input before running seats:
 
 2. **Gainer/loser list or heatmap**
    - Treat as `榜单初筛`.
+   - Do not rank from screenshot percentage alone. For every visible symbol, run a compact per-symbol scan when possible: project/narrative background, Binance official 24h turnover, funding, basis, open interest, long/short ratios, taker flow, and recent 15m structure.
+   - If live Binance data is unavailable, say so and downgrade confidence; do not replace it with memory.
    - Rank symbols into `优先开多候选`, `优先开空候选`, `低置信开多候选`, and `低置信开空候选`.
    - Do not call any symbol immediately actionable without a single-symbol chart and invalidation level.
    - End with `下一步发图优先级`, normally 1-3 names.

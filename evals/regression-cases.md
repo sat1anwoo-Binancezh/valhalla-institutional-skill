@@ -8,6 +8,7 @@ Input: user sends a Binance Futures top-gainer screenshot with 10 names.
 
 Expected:
 - output class is `榜单初筛`;
+- includes a per-symbol scan covering background/narrative, Binance flow/positioning when available, and 15m structure for every visible symbol;
 - ranks candidates into priority long, priority short, low-confidence long, and low-confidence short buckets;
 - does not say `可开空` or `可开多`;
 - asks for 15m charts for 1-3 priority symbols.

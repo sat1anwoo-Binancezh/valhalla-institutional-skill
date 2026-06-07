@@ -60,6 +60,10 @@ Use this for ranking screenshots, heatmaps, or many symbols without full K-line 
 
 一句话结论：
 
+逐币快扫：
+| Symbol | 背景/叙事 | Binance持仓/资金流 | 15m结构 | 倾向 |
+|---|---|---|---|---|
+
 优先开多候选：
 1.
 2.

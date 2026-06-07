@@ -46,6 +46,15 @@ Always choose `开多计划` or `开空计划`. Do not output `可开`, `开多`
 
 For ranking screenshots, produce four lists:
 
+Before ranking, perform a compact row-by-row scan for each visible symbol:
+
+- `Background/narrative`: what the token is, whether the move has a real catalyst, durable narrative, or only ticker-level heat.
+- `Binance futures flow`: 24h quote volume, funding, basis, open interest, global long/short ratio, top-trader position ratio, and taker buy/sell ratio when accessible.
+- `15m structure`: range position, 1h/4h momentum, volume expansion/cooling, and whether price is near high, already rejected, or mid-range.
+- `Execution caveat`: whether the symbol needs a continuation trigger or a failed-retset/rejection trigger before action.
+
+Do not promote a symbol solely because it is top-ranked by percentage change. The screen should explain why each priority candidate can keep rising or why it is likely near exhaustion.
+
 1. `优先开多候选`
    - Strong continuation, price near highs, volume/OI supports move, funding not dangerously crowded.
 2. `优先开空候选`
